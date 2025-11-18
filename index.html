@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Gerador de Senhas</h1>
+       
+        </label>
+    
+
+        <div class="display">
+            <input type="text" id="password" readonly>
+            <button id="copy-button">Copiar</button>
+        </div><!-- display -->
+
+
+        <div class="options">
+            <label>
+                Tamanho da Senha: <span id="length-value">7</span>
+            </label>
+            <input type="range" id="length" min="4" max="32" value="7">
+            <!--QUANTIDADE DE CARACTERES DA SENHA ↑ -->
+
+
+            <label>
+                <input type="checkbox" id="include-uppercase" checked>
+                Letras Maiúsculas
+            </label>
+            <!--INCLUIR LETRAS MAIÚSCULAS ↑ -->
+
+
+            <label>
+                <input type="checkbox" id="include-lowercase" checked>
+                Letras Minúsculas
+            </label>
+            <!--INCLUIR LETRAS MINÚSCULAS ↑ -->
+
+
+            <label>
+                <input type="checkbox" id="include-numbers" checked>
+                Números
+            </label>
+            <!--INCLUIR NÚMEROS ↑ -->
+
+
+            <label>
+                <input type="checkbox" id="include-symbols" checked>
+                Símbolos
+            </label>
+            <!--INCLUIR SÍMBOLOS ↑ -->
+            
+
+            <button id="generate-button">Gerar Senha</button>
+        </div><!-- options -->
+
+    </div><!-- .container -->
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
